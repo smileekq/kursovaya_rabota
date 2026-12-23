@@ -15,21 +15,17 @@
 
 Нужен компилятор g++ с поддержкой C++14.
 
-```
 g++ -std=c++14 -Wall -Wextra kursovaya.cpp -o kursovaya
-```
 
 ## Запуск
 
-```
 ./kursovaya
-```
+
 
 В Windows:
 
-```
 kursovaya.exe
-```
+
 
 ## Меню программы
 
