@@ -13,7 +13,6 @@
 #include <iomanip>
 #include <limits>
 #include <cstdlib>
-
 #ifdef _WIN32
 #include <windows.h>
 #endif
@@ -370,8 +369,8 @@ void showMenu() {
 int main() {
     // Настройка кодировки консоли для Windows
 #ifdef _WIN32
-    SetConsoleCP(1251);
-    SetConsoleOutputCP(1251);
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
 #endif
 
     cout << "========================================\n";
